@@ -1,0 +1,38 @@
+{
+  "AWS": {
+    "us-east-1": {
+      "t2.micro": 0.0116,
+      "t2.small": 0.023,
+      "t2.medium": 0.0464
+    },
+    "us-west-2": {
+      "t2.micro": 0.012,
+      "t2.small": 0.024,
+      "t2.medium": 0.048
+    }
+  },
+  "Azure": {
+    "eastus": {
+      "B1s": 0.012,
+      "B2s": 0.024,
+      "D2s_v3": 0.096
+    },
+    "westeurope": {
+      "B1s": 0.013,
+      "B2s": 0.026,
+      "D2s_v3": 0.098
+    }
+  },
+  "GCP": {
+    "us-central1": {
+      "e2-micro": 0.0076,
+      "e2-small": 0.015,
+      "n1-standard-1": 0.0475
+    },
+    "europe-west1": {
+      "e2-micro": 0.008,
+      "e2-small": 0.016,
+      "n1-standard-1": 0.0485
+    }
+  }
+}

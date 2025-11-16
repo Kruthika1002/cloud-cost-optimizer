@@ -1,0 +1,50 @@
+<!-- templates/advice.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cloud Cost Advice</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cloud Cost Advisor</h1>
+    <p>Select how you'd like to provide usage input:</p>
+
+    <div class="button-group">
+      <button id="manual-btn">Manual Input</button>
+      <button id="simulate-btn">Predefined Profiles</button>
+    </div>
+
+    <!-- Manual Input Form -->
+    <div id="manual-input" style="display:none; margin-top:20px;">
+      <form id="manual-form">
+        <input type="number" id="cpu" step="0.01" placeholder="CPU Usage (0 to 1)" required><br>
+        <input type="number" id="memory" step="0.01" placeholder="Memory Usage (0 to 1)" required><br>
+        <input type="number" id="hours" placeholder="Hours Used" required><br>
+        <input type="number" id="storage" placeholder="Storage (GB)" required><br>
+        <button type="submit">Analyze</button>
+      </form>
+    </div>
+
+    <!-- Simulated Profile Selection -->
+    <div id="profile-input" style="display:none; margin-top:20px;">
+      <h3>Select Usage Type</h3>
+      <select id="usage-type"></select>
+      <button id="analyze-btn">Analyze</button>
+    </div>
+
+    <!-- Results Display -->
+    <div id="results" style="display:none; margin-top:20px;"></div>
+
+    <!-- Report Download -->
+    <div id="download-section" style="display:none; margin-top:10px;">
+      <button id="download-report-btn">Download Report (PDF)</button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
