@@ -79,3 +79,8 @@ GitHub: [https://github.com/Kruthika1002](https://github.com/Kruthika1002)
 LinkedIn: [https://www.linkedin.com/in/kruthika-s-7651172a8/](https://www.linkedin.com/in/kruthika-s-7651172a8/)
 
 ---
+<img width="900" height="1231" alt="image" src="https://github.com/user-attachments/assets/8d536dff-d950-4e30-ba90-d214ae3542e4" />
+
+<img width="900" height="1156" alt="image" src="https://github.com/user-attachments/assets/4e582993-c7e4-42e3-a2b4-97d615722c1b" />
+
+<img width="500" height="710" alt="image" src="https://github.com/user-attachments/assets/63299132-2fa7-44e4-a5bd-0239d79a7172" />
